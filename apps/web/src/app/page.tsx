@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
 import { brl } from '@iris/shared/plans';
 import { TechBackground } from '@/components/background';
+import { ChatIris } from '@/components/chat-iris';
 import {
   IrisMark, IconChat, IconCart, IconCatalog, IconInvoice, IconSheet, IconFunnel, IconApi, IconShield, IconCheck, IconArrow,
 } from '@/components/icons';
@@ -197,6 +198,7 @@ export default async function Landing() {
           <span className="flex flex-wrap gap-4"><Link href="/termos" className="text-muted hover:text-ink">Termos de uso</Link><span>© {new Date().getFullYear()} Iris · Atendimento com IA para lojistas</span></span>
         </div>
       </footer>
+      <ChatIris />
     </>
   );
 }
